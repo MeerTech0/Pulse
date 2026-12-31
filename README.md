@@ -11,7 +11,7 @@
 
 <p><strong>A notch and a dock for Windows and Linux.<br />Physics-animated, reactive, and built to replace your taskbar.</strong></p>
 
-[![Latest release](https://shieldcn.dev/badge/release-v1.0.0.svg?logo=lu:Tag)](https://github.com/MeerTech0/Pulse/releases/latest)
+[![Latest release](https://shieldcn.dev/badge/release-v1.0.1.svg?logo=lu:Tag)](https://github.com/MeerTech0/Pulse/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/MeerTech0/Pulse/total?logo=github)](https://github.com/MeerTech0/Pulse/releases)
 [![License](https://shieldcn.dev/github/license/MeerTech0/Pulse.svg?logo=lu:Scale)](LICENSE)
 [![Platform](https://shieldcn.dev/badge/platform-Windows%20%7C%20Linux.svg?logo=lu:Monitor)](#install)
