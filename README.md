@@ -20,7 +20,7 @@
 
 <a href="https://github.com/MeerTech0/Pulse/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/buttons/download-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="docs/buttons/download-light.webp" /><img src="docs/buttons/download-dark.webp" width="127" height="40" alt="Download" /></picture></a>
 
-[Features](#features) &nbsp;·&nbsp; [Install](#install) &nbsp;·&nbsp; [Settings](SETTINGS.md) &nbsp;·&nbsp; [Report a bug](https://github.com/MeerTech0/Pulse/issues/new/choose)
+[Website](https://pulsefrog.vercel.app) &nbsp;·&nbsp; [Features](#features) &nbsp;·&nbsp; [Install](#install) &nbsp;·&nbsp; [Settings](SETTINGS.md) &nbsp;·&nbsp; [Report a bug](https://github.com/MeerTech0/Pulse/issues/new/choose)
 
 <br />
 
